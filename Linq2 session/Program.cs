@@ -1,4 +1,5 @@
-﻿using static LINQ1.Source;
+﻿using LINQ1;
+using static LINQ1.Source;
 namespace Linq2_session
 {
     internal class Program
@@ -17,6 +18,20 @@ namespace Linq2_session
             Console.WriteLine("--------------------------------------------------------------------------------");
 
             #endregion
+
+
+            #region Question 2
+
+            var page2 = ProductList.Skip((1) * 5).Take(5);
+
+            foreach (var product in page2)
+            {
+                Console.WriteLine($"Product ID: {product.ProductID}, Product Name: {product.ProductName}");
+            }
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
+
         }
     }
 }
