@@ -272,7 +272,17 @@ namespace Linq2_session
                 Console.WriteLine(s);
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
+
+            #region Question 21
+            var sold = ProductList.Zip(CustomerList, (p, c) => $"{p.ProductName} sold to {c.CustomerName}");
+            foreach (var s in sold)
+                Console.WriteLine(s);
+            #endregion
         }
+
+
+
+
 
     }
 }
