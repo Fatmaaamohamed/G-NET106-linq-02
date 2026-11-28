@@ -1,5 +1,10 @@
 ﻿using LINQ1;
+using System.Diagnostics.Metrics;
+using System.Runtime.Intrinsics.X86;
+using System.Text.RegularExpressions;
 using static LINQ1.Source;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
 namespace Linq2_session
 {
     internal class Program
@@ -119,6 +124,48 @@ namespace Linq2_session
                 Console.WriteLine($"Category: {category}");
             }
 
+            #endregion
+
+
+            #region Question 9
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            Customer[] Customers = new Customer[]
+           {
+                new Customer
+                {
+                    CustomerID = "1",
+                    Country = "Egypt",
+                    Orders = new Order[0]
+                },
+                new Customer
+                {
+                    CustomerID = "2",
+                    Country = "Egypt",
+                    Orders = new Order[0]
+                },
+                new Customer
+                {
+                    CustomerID = "3",
+                    Country = "USA",
+                    Orders = new Order[0]
+                }
+           };
+
+            var Country = from c in Customers
+                          group c by c.Country into countryGroup
+                          select new
+                          {
+                              Country = countryGroup.Key,
+                              Count = countryGroup.Count(),
+                              TotalOrderValue = countryGroup.Sum(c => c.Orders.Sum(o => o.Total))
+                          };
+
+            foreach (var country in Country)
+            {
+                Console.WriteLine($"Country: {country.Country}, Customer Count: {country.Count}, Total Order Value: {country.TotalOrderValue}");
+            }
+
+            Console.WriteLine("--------------------------------------------------------------------------------");  
             #endregion
 
         }
