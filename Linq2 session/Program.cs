@@ -263,7 +263,15 @@ namespace Linq2_session
             Console.WriteLine(string.Join(", ", Enumerable.Range(1, 30).Where(n => n % 2 == 0)));
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
-            
+
+
+            #region Question 20
+            var combined = ProductList.Take(3).Select(p => p.ProductName)
+                       .Concat(CustomerList .Take(3).Select(c => c.CustomerName));
+            foreach (var s in combined)
+                Console.WriteLine(s);
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
         }
 
     }
