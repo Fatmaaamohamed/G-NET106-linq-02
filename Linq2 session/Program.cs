@@ -235,6 +235,12 @@ namespace Linq2_session
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
 
+            #region Question 16
+
+            var firstOver50 = ProductList.First(p => p.UnitPrice > 50);
+            Console.WriteLine($"{firstOver50.ProductName} - {firstOver50.UnitPrice}");
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
 
         }
 
