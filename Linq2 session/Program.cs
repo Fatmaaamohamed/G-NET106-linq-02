@@ -71,6 +71,16 @@ namespace Linq2_session
 
 
 
+            #region Question 6
+            var groupbyCategory = ProductList.GroupBy(p => p.Category);
+
+            foreach (var group in groupbyCategory)
+            {
+                Console.WriteLine($"Category: {group.Key}, Product Count: {group.Count()}");
+            }
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
         }
     }
 }
