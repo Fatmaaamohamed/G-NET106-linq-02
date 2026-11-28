@@ -212,6 +212,17 @@ namespace Linq2_session
             #endregion
 
 
+            #region Question 14
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            string[] list1 = { "Germany", "France", "UK", "Spain" };
+            string[] list2 = { "france", "SPAIN", "Italy" };
+
+            Console.WriteLine(string.Join(", ",
+          list1.Except(list2, StringComparer.OrdinalIgnoreCase)));
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
         }
 
     }
