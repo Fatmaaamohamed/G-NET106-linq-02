@@ -242,6 +242,13 @@ namespace Linq2_session
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
 
+
+            #region Question 17
+
+            var firstOver500 = ProductList.FirstOrDefault(p => p.UnitPrice > 500);
+            Console.WriteLine(firstOver500 == null ? "null (no product over $500)" : $"{firstOver500.ProductName} - {firstOver500.UnitPrice}");
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
         }
 
     }
