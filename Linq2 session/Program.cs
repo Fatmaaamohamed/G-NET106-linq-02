@@ -257,7 +257,13 @@ namespace Linq2_session
 
             #endregion
 
-
+            #region Question 19
+            Console.WriteLine("--------------------------------------------------------------------------------");
+          
+            Console.WriteLine(string.Join(", ", Enumerable.Range(1, 30).Where(n => n % 2 == 0)));
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
+            
         }
 
     }
