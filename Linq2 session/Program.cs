@@ -199,6 +199,20 @@ namespace Linq2_session
                 Console.WriteLine(c);
 
             #endregion
+
+
+
+            #region Question 13
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            int[] setA = { 1, 3, 5, 7, 9, 11, 13 };
+            int[] setB = { 3, 6, 9, 12, 15, 13 };
+
+            Console.WriteLine(string.Join(", ", setA.Except(setB)));
+            #endregion
+
+
         }
+
     }
 }
