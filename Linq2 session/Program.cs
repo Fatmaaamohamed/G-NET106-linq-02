@@ -165,9 +165,19 @@ namespace Linq2_session
                 Console.WriteLine($"Country: {country.Country}, Customer Count: {country.Count}, Total Order Value: {country.TotalOrderValue}");
             }
 
-            Console.WriteLine("--------------------------------------------------------------------------------");  
+            Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
 
+
+
+            #region Question 10
+
+            int totalUnits = ProductList.Sum(p => (int)p.UnitsInStock);    
+
+            Console.WriteLine($"Total Units in Stock: {totalUnits}");
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
         }
     }
 }
