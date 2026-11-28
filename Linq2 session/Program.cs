@@ -178,6 +178,19 @@ namespace Linq2_session
 
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
+
+            #region Question 11
+
+            decimal max = ProductList.Max(p => p.UnitPrice);
+
+            Console.WriteLine($"MOST EXPENSIVE product price: {max}");
+
+            decimal min = ProductList.Min(p => p.UnitPrice);
+
+            Console.WriteLine($"MOST CHEAPEST product price: {min}");
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
         }
     }
 }
