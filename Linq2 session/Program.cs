@@ -108,6 +108,19 @@ namespace Linq2_session
 
 
 
+            #region Question 8
+            var categoriesWithMoreThan3Products = ProductList.GroupBy(p => p.Category)
+                                                            .Where(p => p.Count() > 3)
+                                                            .Select(p => p.Key);
+
+            Console.WriteLine("Categories with more than 3 products:");
+            foreach (var category in categoriesWithMoreThan3Products)
+            {
+                Console.WriteLine($"Category: {category}");
+            }
+
+            #endregion
+
         }
     }
 }
