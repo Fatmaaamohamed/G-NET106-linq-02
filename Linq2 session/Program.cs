@@ -191,6 +191,14 @@ namespace Linq2_session
 
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
+
+
+            #region Question 12
+
+            foreach (var c in ProductList.Select(p => p.Category).Distinct())
+                Console.WriteLine(c);
+
+            #endregion
         }
     }
 }
