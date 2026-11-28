@@ -44,6 +44,19 @@ namespace Linq2_session
 
             #endregion
 
+
+            #region Question 4
+
+            var SeaFoodInStock = ProductList.Where(p => p.Category == "Seafood" ).All(p=>p.UnitsInStock > 0);
+
+            foreach (var product in ProductList.Where(p => p.Category == "Seafood"))
+            {
+                Console.WriteLine($"Product Name: {product.ProductName}, Units In Stock: {product.UnitsInStock}");
+            }
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+
+            #endregion
         }
     }
 }
