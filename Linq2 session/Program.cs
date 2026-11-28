@@ -32,6 +32,18 @@ namespace Linq2_session
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
 
+
+            #region Question 3
+
+            var price = ProductList.OrderBy(p => p.UnitPrice).TakeWhile(p => p.UnitPrice < 25);
+            foreach (var product in price)
+            {
+                Console.WriteLine($"Product Name: {product.ProductName}, Unit Price: {product.UnitPrice}");
+            }
+            Console.WriteLine("--------------------------------------------------------------------------------");
+
+            #endregion
+
         }
     }
 }
