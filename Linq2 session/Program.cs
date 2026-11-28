@@ -223,6 +223,19 @@ namespace Linq2_session
 
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
+
+            #region Question 15
+
+            var productDict = ProductList.ToDictionary(p => p.ProductID);
+            if (productDict.TryGetValue(18, out var p18))
+                Console.WriteLine($"{p18.ProductID}: {p18.ProductName} - {p18.UnitPrice}");
+            else
+                Console.WriteLine("Product 18 not found");
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+            #endregion
+
+
         }
 
     }
