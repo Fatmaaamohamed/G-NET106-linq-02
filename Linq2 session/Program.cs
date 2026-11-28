@@ -81,6 +81,33 @@ namespace Linq2_session
 
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
+
+
+            #region Question 7
+
+
+            var groupbyCategoryNames = ProductList.GroupBy(p => p.Category)
+                                                .Select(g => new
+                                                {
+                                                    Category = g.Key,
+                                                    ProductNames = g.Select(p => p.ProductName)
+                                                });
+
+            foreach (var group in groupbyCategoryNames)
+            {
+                Console.WriteLine($"Category: {group.Category}");
+                foreach (var productName in group.ProductNames)
+                {
+                    Console.WriteLine($"Product Name: {productName}");
+                }
+            }
+
+            Console.WriteLine("--------------------------------------------------------------------------------");
+
+            #endregion
+
+
+
         }
     }
 }
