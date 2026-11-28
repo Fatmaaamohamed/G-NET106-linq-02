@@ -249,6 +249,15 @@ namespace Linq2_session
             Console.WriteLine(firstOver500 == null ? "null (no product over $500)" : $"{firstOver500.ProductName} - {firstOver500.UnitPrice}");
             Console.WriteLine("--------------------------------------------------------------------------------");
             #endregion
+
+            #region Question 18
+           
+            foreach (var line in Enumerable.Range(1, 10).Select(i => $"7 x {i} = {7 * i}"))
+                Console.WriteLine(line);
+
+            #endregion
+
+
         }
 
     }
